@@ -1,0 +1,219 @@
+
+/* FUNDO DA PÁGINA */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #1e416b;
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+/* CABEÇALHO */
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.cabecalho h1 {
+    font-size: 32px;
+    margin: 0;
+}
+/* MENU */
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+/* TÍTULO */
+
+.titulo {
+    text-align: center;
+    font-size: 36px;
+    color: #b58ae8;
+    margin: 20px 0 30px;
+}
+
+/* APRESENTAÇÃO */
+
+.inicio {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 30px;
+    gap: 60px;
+    box-sizing: border-box;
+}
+
+.apresentacao {
+    flex: 1;
+    text-align: left;
+}
+
+.apresentacao h2 {
+    font-size: 38px;
+}
+
+.apresentacao h3 {
+    font-size: 32px;
+    color: #b58ae8;
+}
+
+.apresentacao h4 {
+    font-size: 21px;
+}
+
+.apresentacao p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* AVATAR  */
+
+.avatar {
+    flex-shrink: 0;
+    margin-top: 70px;
+}
+
+.avatar img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+/* BOTÃO */
+
+.button {
+    display: inline-block;
+    background-color: #a477df;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #8b5bc4;
+}
+
+/* PROJETOS */
+
+.projetos {
+    text-align: center;
+    padding: 60px 30px;
+}
+
+.projetos h2 {
+    color: #a477df;
+    font-size: 38px;
+}
+
+.projetos p {
+    color: white;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* CARDS */
+
+.projetos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.card {
+    background-color: #294f7c;
+    color: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    color: #c2a1ed;
+}
+
+.card p {
+    color: white;
+}
+
+/* RODAPÉ */
+
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: auto;
+    color: white;
+}
+
+    .cabecalho {
+        padding: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .inicio {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .apresentacao {
+        text-align: center;
+    }
+
+    .avatar {
+        margin-top: 20px;
+    }
+
+    .titulo {
+        font-size: 30px;
+    }
+
+/*contato*/
+  .contato a {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.contato h2 {
+    font-size: 32px;
+}
+
+.contato p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+.contato {
+    padding: 20px 40px;
+    flex: 1;
+}
+
